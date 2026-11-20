@@ -1,0 +1,15 @@
+# Пароли, ключи, токены
+*.env
+*.key
+*.pem
+*.tar
+wazuh-passwords.txt
+
+# Логи и дампы
+*.log
+*.pcap
+*.pcapng
+
+# Мусор ОС
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+<group name="windows,attack,">
+  <rule id="100100" level="12">
+    <if_sid>63103</if_sid>
+    <description>CRITICAL: Windows Security audit log cleared - possible anti-forensics</description>
+    <mitre>
+      <id>T1070.001</id>
+    </mitre>
+  </rule>
+</group>
